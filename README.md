@@ -3,6 +3,7 @@
 MIDIを2本のロボットハンドがリアルタイムに演奏する、3DピアノのWebアプリです。Three.jsで描画し、運指プランを事前に計算して、鍵盤・ペダル・手の動きまで含めた演奏をブラウザ上で再現します。通常UIは日本語化し（Programme・Cinematic・ビジュアルスタイル名などの演出表記は英語を維持）、クラシックを中心に9曲を収録しています。起動時のローディング画面では、五線譜と音符が金インクで描かれていく演出と「created by tsuda」の筆記体サインが表示されます。
 
 公開ページ: https://asoka501.github.io/Git_classic/
+Cloudflare Workers 版: https://sonata-mechanica.river-ancient.workers.dev/
 
 ![Sonata Mechanica](docs/images/mechanical-pianist-header.jpg)
 
@@ -52,6 +53,8 @@ MIDIを2本のロボットハンドがリアルタイムに演奏する、3Dピ�
 3. ビルド成果物が GitHub Pages へ公開されます。
 
 Pages の設定は **Settings → Pages → Source: GitHub Actions** です。公開URLは https://asoka501.github.io/Git_classic/ で、相対パス設定のためリポジトリ名に依存せず動作します。
+
+Cloudflare Workers 版も同じ `main` へのプッシュで自動デプロイされます（Workers Builds が `wrangler.jsonc` の設定でビルドし、https://sonata-mechanica.river-ancient.workers.dev/ へ公開します）。
 
 ## ローカル実行手順
 
